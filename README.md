@@ -7,3 +7,6 @@ Gera uma chave simétrica segura e aleatória.
 Lê os arquivos `chave.key` e `mensagem.txt` gerados anteriormente.
    - Utiliza a chave recuperada para abrir o conteúdo.
    - Exibe a mensagem original decodificada na tela.
+
+necessário ter a biblioteca cryptography. acessar o prompt de comando e digitar pip install cryptography, para então instalar a mesma.
+as bibliotecas python criptografar.py, python descriptografar.py também são interessantes, para criptografar, e posteriormente, descriptografar arquivos.
