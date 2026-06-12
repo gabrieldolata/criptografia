@@ -1,0 +1,14 @@
+from cryptography.fernet import Fernet
+
+chave = Fernet.generate_key()
+f = Fernet(chave)
+
+texto = input('adicione o texto que deseja criptografar: ').strip()
+
+texto_cifrado = f.encrypt(texto.encode())
+
+print(f'chave gerada: {chave.decode()}')
+print(f'dados criptografados: {texto_cifrado.decode()}')
+
+print(f'texto decriptografado (bytes crus): {f.decrypt(texto_cifrado)}')
+print(f'texto decriptografado (bytes decodificados): {f.decrypt(texto_cifrado).decode()}')
